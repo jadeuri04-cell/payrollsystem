@@ -9,7 +9,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
     exit();
 }
 
-require_once __DIR__ . '/../config/Database.php';
+require_once __DIR__ . '/../Config/Database.php';
 
 $database = new \Database();
 $db = $database->connect();

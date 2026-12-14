@@ -13,8 +13,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
 }
 
 try {
-    require_once __DIR__ . '/../config/Database.php';
-    require_once __DIR__ . '/../models/User.php';
+    require_once __DIR__ . '/../Config/Database.php';
+    require_once __DIR__ . '/../Models/User.php';
 
     $database = new \Database();
     $db =$database->connect();
